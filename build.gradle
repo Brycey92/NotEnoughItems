@@ -2,8 +2,8 @@ buildscript {
     repositories {
         jcenter()
         maven {
-            name = "forge"
-            url = "http://files.minecraftforge.net/maven"
+            name = "Forge Maven"
+            url = "https://maven.minecraftforge.net/"
         }
     }
     dependencies {
@@ -33,18 +33,31 @@ configFile.withReader {
 //add dependency repositories
 repositories {
     maven {
-        name = "CB Repo."
-        url = "http://chickenbones.net/maven/"
+        name = "CB Repo"
+        url = "https://chickenbones.net/maven/"
     }
     maven {
-        name = "JEI Maven."
-        url = "http://dvs1.progwml6.com/files/maven"
+        name = "JEI Maven"
+        url = "https://dvs1.progwml6.com/files/maven"
+    }
+    maven {
+        name = "Covers1624 Maven"
+        url = "https://maven.covers1624.net/service/rest/repository/browse/maven-hosted/codechicken/CodeChickenLib/"
+    }
+    maven {
+        name = "CurseMaven"
+        url = "https://cursemaven.com"
+    }
+    maven {
+        name = 'CleanroomMC CurseMaven'
+        url = 'https://curse.cleanroommc.com'
     }
 }
 
 dependencies {
     compile "codechicken:CodeChickenLib:${config.mc_version}-${config.ccl_version}:deobf"
-    compile "mezz.jei:jei_${config.mc_version}:${config.jei_version}"
+    //compile "mezz.jei:jei_${config.mc_version}:${config.jei_version}"
+    compile "curse.maven:jei-238222:8392243"
 }
 
 version = "${project.config.mod_version}." + System.getenv("BUILD_NUMBER") ?: "git"
