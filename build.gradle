@@ -3,7 +3,7 @@ buildscript {
         jcenter()
         maven {
             name = "forge"
-            url = "http://files.minecraftforge.net/maven"
+            url = "https://maven.minecraftforge.net/"
         }
     }
     dependencies {
@@ -33,12 +33,16 @@ configFile.withReader {
 //add dependency repositories
 repositories {
     maven {
-        name = "CB Repo."
-        url = "http://chickenbones.net/maven/"
+        name = "CB Repo"
+        url = "https://chickenbones.net/maven/"
     }
     maven {
-        name = "JEI Maven."
-        url = "http://dvs1.progwml6.com/files/maven"
+        name = "JEI Maven"
+        url = "https://dvs1.progwml6.com/files/maven"
+    }
+    maven {
+        name = "Covers1624 Maven"
+        url = "https://maven.covers1624.net/service/rest/repository/browse/maven-hosted/codechicken/CodeChickenLib/"
     }
 }
 
