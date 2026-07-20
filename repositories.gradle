@@ -1,0 +1,16 @@
+// Add any additional repositories for your dependencies here
+
+repositories {
+    maven {
+        name = "CB Repo"
+        url = "https://chickenbones.net/maven/"
+    }
+    maven {
+        name = "JEI Maven"
+        url = "https://dvs1.progwml6.com/files/maven"
+    }
+    maven {
+        name = "Covers1624 Maven"
+        url = "https://maven.covers1624.net/service/rest/repository/browse/maven-hosted/codechicken/CodeChickenLib/"
+    }
+}
